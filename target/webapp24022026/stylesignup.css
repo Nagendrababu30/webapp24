@@ -1,0 +1,27 @@
+.container{
+    height: 600px;
+    border: 1px solid grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightblue;
+    position: relative;
+}
+
+.btn{
+    margin: 10px;
+}
+
+.innercontainer{
+    border-radius: 20px;
+    background-color: azure;
+    border: 1px solid grey;
+    padding: 20px;
+}
+
+h1{
+    background-color: bisque;
+    position: absolute;
+    top:80px;
+    left: auto;
+}
